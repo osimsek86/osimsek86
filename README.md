@@ -12,28 +12,28 @@ Bilgisayarlı görü (nesne tespiti) ve büyük dil modelleri üzerine araçlar,
 
 | Proje | Ne yapar? |
 |---|---|
-| **[evren-yolo-egitim-profilleri](https://github.com/osimsek86/evren-yolo-egitim-profilleri)** | Farklı görüntü alanlarına özel YOLO eğitim profilleri ve eğitim öncesi veri seti kontrolleri. |
+| **[yunus-yolo-egitimi](https://github.com/osimsek86/yunus-yolo-egitimi)** | Farklı görüntü alanlarına özel YOLO eğitim profilleri ve eğitim öncesi veri seti kontrolleri. |
 
 ### Veri setleri ve kalite
 
 | Proje | Ne yapar? |
 |---|---|
-| **[evren-veri-seti-katalogu](https://github.com/osimsek86/evren-veri-seti-katalogu)** | Açık Türkçe bilgisayarlı görü veri setleri için aranabilir katalog. |
-| **[evren-veri-seti-kalite-denetimi](https://github.com/osimsek86/evren-veri-seti-kalite-denetimi)** | Yinelenen görsel, bozuk kutu, uzun dosya adı ve boş doğrulama sınıfı gibi sorunları denetler. |
-| **[evren-otomatik-etiketleme](https://github.com/osimsek86/evren-otomatik-etiketleme)** | Etiketleri iki bağımsız modelin uzlaşısıyla doğrular ve eksik kutu önerir. |
+| **[sincap-veri-katalogu](https://github.com/osimsek86/sincap-veri-katalogu)** | Açık Türkçe bilgisayarlı görü veri setleri için aranabilir katalog. |
+| **[baykus-veri-denetimi](https://github.com/osimsek86/baykus-veri-denetimi)** | Yinelenen görsel, bozuk kutu, uzun dosya adı ve boş doğrulama sınıfı gibi sorunları denetler. |
+| **[ari-etiketleme](https://github.com/osimsek86/ari-etiketleme)** | Etiketleri iki bağımsız modelin uzlaşısıyla doğrular ve eksik kutu önerir. |
 
 ### Kıyaslama ve değerlendirme
 
 | Proje | Ne yapar? |
 |---|---|
-| **[evren-model-degerlendirme](https://github.com/osimsek86/evren-model-degerlendirme)** | mAP farkını yorumlar, güven eşiğini ayarlar ve tahminleri görsel olarak denetler. |
-| **[evren-llm-kiyaslama](https://github.com/osimsek86/evren-llm-kiyaslama)** | EVREN LLM API modellerini kodlama, matematik, görsel, OCR ve uzun bağlam görevlerinde ölçer. |
+| **[sahin-model-degerlendirme](https://github.com/osimsek86/sahin-model-degerlendirme)** | mAP farkını yorumlar, güven eşiğini ayarlar ve tahminleri görsel olarak denetler. |
+| **[tilki-llm-kiyaslama](https://github.com/osimsek86/tilki-llm-kiyaslama)** | EVREN LLM API modellerini kodlama, matematik, görsel, OCR ve uzun bağlam görevlerinde ölçer. |
 
 ### Araçlar
 
 | Proje | Ne yapar? |
 |---|---|
-| **[evren-claude-desktop-koprusu](https://github.com/osimsek86/evren-claude-desktop-koprusu)** | Claude Desktop'ı yerel bir köprü üzerinden EVREN LLM API ile kullanmayı sağlar. |
+| **[kunduz-claude-koprusu](https://github.com/osimsek86/kunduz-claude-koprusu)** | Claude Desktop'ı yerel bir köprü üzerinden EVREN LLM API ile kullanmayı sağlar. |
 
 ### Siebel modelleri — Hugging Face
 
