@@ -8,7 +8,7 @@
 
 Bilgisayarlı görü (nesne tespiti) ve büyük dil modelleri üzerine araçlar, kıyaslamalar ve veri seti katalogları paylaşıyorum.
 
-### Modeller ve SDK
+### Model eğitimi
 
 | Proje | Ne yapar? |
 |---|---|
