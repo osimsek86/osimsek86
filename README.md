@@ -22,7 +22,7 @@ Fine-tuned and quantized GGUF language models for Siebel CRM, published on Huggi
 
 <a href="https://osimsek86.github.io/evren-rehber-araclari/"><img src="https://osimsek86.github.io/evren-rehber-araclari/gorsel/bilgi-gizleme.jpg" alt="Guide card: hide personal data before you paste text into an AI" width="720"></a>
 
-I write hands-on guides in Turkish for [EVREN](https://evren.ssyz.org.tr/forum), the AI platform of Türkiye's defence industry (SSYZ). [This site](https://osimsek86.github.io/evren-rehber-araclari/) lists all of them with what we did, what it is for and what we saw. The files are in [evren-rehber-araclari](https://github.com/osimsek86/evren-rehber-araclari), including a single-file page that hides personal data before you paste text into an LLM: [open it](https://osimsek86.github.io/evren-rehber-araclari/gizle.html). Not an official EVREN repository.
+I write hands-on guides in Turkish for [EVREN](https://evren.ssyz.org.tr/forum), the AI platform of Türkiye's defence industry (SSYZ). [This site](https://osimsek86.github.io/evren-rehber-araclari/) lists all of them with what we did, what it is for and what we saw. The files are in [evren-rehber-araclari](https://github.com/osimsek86/evren-rehber-araclari), including a single-file page that hides personal data before you paste text into an LLM: [open it](https://osimsek86.github.io/evren-rehber-araclari/gizle.html). Two more pages turn a chat answer into a real file: [Word](https://osimsek86.github.io/evren-rehber-araclari/word-yap.html) and [Excel](https://osimsek86.github.io/evren-rehber-araclari/excel-yap.html). Not an official EVREN repository.
 
 ### Find me
 
