@@ -20,7 +20,7 @@ Fine-tuned and quantized GGUF language models for Siebel CRM, published on Huggi
 
 ### Guides and tools
 
-I write hands-on guides in Turkish on the forum of [EVREN](https://evren.ssyz.org.tr/forum), Türkiye's national AI platform. The pages and scripts from those guides live in [evren-rehber-araclari](https://github.com/osimsek86/evren-rehber-araclari), including a single-file page that hides personal data before you paste text into an LLM: [open it](https://osimsek86.github.io/evren-rehber-araclari/gizle.html). Not an official EVREN repository.
+I write hands-on guides in Turkish on the forum of [EVREN](https://evren.ssyz.org.tr/forum), the AI platform of Türkiye's defence industry (SSYZ). The pages and scripts from those guides live in [evren-rehber-araclari](https://github.com/osimsek86/evren-rehber-araclari), including a single-file page that hides personal data before you paste text into an LLM: [open it](https://osimsek86.github.io/evren-rehber-araclari/gizle.html). Not an official EVREN repository.
 
 ### Find me
 
