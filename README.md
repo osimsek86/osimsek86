@@ -18,6 +18,10 @@ Fine-tuned and quantized GGUF language models for Siebel CRM, published on Huggi
 
 [siebelv2-gguf](https://huggingface.co/adalberts/siebelv2-gguf) · [siebelv2-cpt-gguf](https://huggingface.co/adalberts/siebelv2-cpt-gguf) · [Siebel-Llama-3.1-8B-Q8-GGUF](https://huggingface.co/adalberts/Siebel-Llama-3.1-8B-Q8-GGUF) · [siebelv2_q8cptandsft](https://huggingface.co/adalberts/siebelv2_q8cptandsft) · [ssonstf](https://huggingface.co/adalberts/ssonstf)
 
+### Guides and tools
+
+I write hands-on guides in Turkish on the forum of [EVREN](https://evren.ssyz.org.tr/forum), Türkiye's national AI platform. The pages and scripts from those guides live in [evren-rehber-araclari](https://github.com/osimsek86/evren-rehber-araclari), including a single-file page that hides personal data before you paste text into an LLM: [open it](https://osimsek86.github.io/evren-rehber-araclari/gizle.html). Not an official EVREN repository.
+
 ### Find me
 
-[LinkedIn](https://www.linkedin.com/in/oguzhan-simsek-dev/) · [Hugging Face](https://huggingface.co/adalberts)
+[LinkedIn](https://www.linkedin.com/in/oguzhan-simsek-dev/) · [YouTube](https://www.youtube.com/@oguzhansimsek1841) · [X](https://x.com/BogachanUrla) · [Hugging Face](https://huggingface.co/adalberts)
